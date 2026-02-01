@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Me Page</title>
+</head>
+<body>
+    <h1>User Info</h1>
+    <p><strong>Subject:</strong> <span th:text="${sub}"></span></p>
+    <h2>Claims:</h2>
+    <ul>
+        <li th:each="entry : ${claims.entrySet()}">
+            <span th:text="${entry.key}"></span>: <span th:text="${entry.value}"></span>
+        </li>
+    </ul>
+</body>
+</html>
